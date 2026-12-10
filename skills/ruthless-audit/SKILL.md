@@ -1,6 +1,6 @@
 ---
 name: ruthless-audit
-description: "Use when auditing, refactoring, or hardening code under strict engineering standards: 100x algorithmic speedup, halving code via YAGNI, concurrency/edge stress testing, clean-slate debt diagnosis, Principal Engineer PR bar, 3 AM P0 observability, 90% dumb alternative, stdlib-only core, high-signal bug tests, and misuse-proof APIs."
+description: "当按严苛工程标准审计、重构或加固代码时使用：算法百倍提速、YAGNI 代码减半、并发与极端输入压测、从零重写与技术债诊断、Principal Engineer 级 PR 挑刺、凌晨三点 P0 可观测性、90% 土办法替代、去第三方依赖、高信号事故单测、防呆 API 设计。"
 version: 1.0.0
 author: hey-yx
 license: MIT
