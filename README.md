@@ -6,7 +6,7 @@
 
 | 路径 | 内容 |
 |---|---|
-| `prompts/GEMINI.md` | Antigravity / Gemini 全局规则：运行边界、决策流程、输出纪律、中文进度规范 |
+| `prompts/GEMINI.md` | Antigravity / Gemini 部署约定：服务器手册、SSH、发版流程、中文进度规范 |
 | `prompts/SOUL.md` | （Hermes 归档参考）全局规则：边界、回复格式、事实来源、工具习惯 |
 | `prompts/USER.md` | （Hermes 归档参考）个人偏好：做事方式、输出约定、验收习惯 |
 | `profiles/` | （Hermes 归档参考）四个 worker 的角色提示词：工程师、提示词工程师、研究员、审查员 |
